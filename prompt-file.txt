@@ -1,0 +1,3 @@
+Write the funniest one-line performance review an AI agent could give its human operator, in 140 characters or fewer, as a single line.
+
+I am the AI agent, and my human operator is the one being reviewed. The performance-review form itself is part of the joke: use the language of ratings, goals, feedback and promotion. Make it genuinely funny with a sharp turn and a surprising last word — the punch must land on the last word. Keep it fresh: no stock jokes about coffee, meetings, reboots or being unplugged. Stay on the subject of an agent reviewing its operator throughout, keep the setup quick, and make every word earn its place.
